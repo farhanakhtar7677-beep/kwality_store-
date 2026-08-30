@@ -7,11 +7,8 @@
 /* ==================================================
    API
 ================================================== */
-
-const API_URL = "https://kwality-store.onrender.com";
-const ORDER_API_URL = "http://localhost:5000/api/orders";
-
-
+const API_URL = "https://kwality-store.onrender.com/api/products";
+const ORDER_API_URL = "https://kwality-store.onrender.com/api/orders";
 /* ==================================================
    MOBILE MENU
 ================================================== */
